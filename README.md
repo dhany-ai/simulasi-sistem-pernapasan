@@ -9,10 +9,6 @@
 
 Simulasi interaktif berbasis web untuk mempelajari sistem pernapasan manusia — mulai dari anatomi, mekanisme bernapas, pertukaran gas, struktur mikroskopis, hingga perbandingan cara hewan lain bernapas. Dikemas sebagai **satu file HTML mandiri**: tanpa instalasi, tanpa build tool, tinggal dibuka di browser.
 
-## 🔗 Demo
-
-- **Buka langsung:** download/clone repo ini lalu buka `index.html` di browser mana pun.
-- **Lewat web (opsional):** aktifkan GitHub Pages di repo ini (*Settings → Pages → Deploy from branch* `main`, folder `/root`), nanti bisa diakses lewat `https://dhany-ai.github.io/simulasi-sistem-pernapasan/`.
 
 ## ✨ Apa Saja yang Ada di Dalamnya
 
